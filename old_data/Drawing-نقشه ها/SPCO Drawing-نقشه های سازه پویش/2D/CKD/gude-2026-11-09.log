@@ -1,0 +1,4 @@
+14:33:03:369 [CRITICAL]	SharedConnection - Failed to open WinHTTP Session. The operation completed successfully.
+, last error code = 0 
+14:33:03:369 [ERROR]	Failed to Configure Secure Protocols. The operation completed successfully.
+, last error code = 0 
